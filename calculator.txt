@@ -1,0 +1,10 @@
+a= float(input("enter a number"))
+b= float(input("enter a number"))
+sum=a+b
+multi=a*b
+sub=a-b
+div=a/b
+print("sum",sum)
+print("sub",sub)
+print("multi",multi)
+print("div",div)
